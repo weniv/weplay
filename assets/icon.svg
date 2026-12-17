@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#2E6FF2"/>
+  <!-- An open speed dial; the warm segment marks the fast end. -->
+  <path d="M124.36 352A152 152 0 0 1 332 144.36" fill="none" stroke="#DEE8FF" stroke-width="36" stroke-linecap="round"/>
+  <path d="M378.97 186.66A152 152 0 0 1 387.64 352" fill="none" stroke="#FFC46B" stroke-width="36" stroke-linecap="round"/>
+  <path d="M228 204l98 58q20 12 0 24l-98 58q-16 10-16-8V212q0-18 16-8Z" fill="#FFFFFF"/>
+</svg>

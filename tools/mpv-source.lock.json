@@ -1,0 +1,789 @@
+{
+ "build": {
+  "release": "https://github.com/shinchiro/mpv-winbuild-cmake/releases/tag/20261020",
+  "asset": "mpv-x86_64-20261020-git-6a262d11f6.7z",
+  "run": 39344977314,
+  "job": 118375304391,
+  "recipe_repo": "shinchiro/mpv-winbuild-cmake",
+  "mpv_version": "mpv v0.41.0-1224-g6a262d11f",
+  "ffmpeg_version": "FFmpeg N-127734-g38ac3a923",
+  "libplacebo_version": "libplacebo v7.377.0 (v7.360.0-176-g285d1cc-dirty)"
+ },
+ "recipe": {
+  "repo": "shinchiro/mpv-winbuild-cmake",
+  "commit": "1f8d2e76255abc48f0456d9be99b4cab9c6566e6"
+ },
+ "packages": {
+  "amf-headers": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git",
+   "branch": "master",
+   "commit": "57ee0cfb0e1a08d9041f77435653794c1b012be0",
+   "committed": "2026-10-16T19:22:05Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "angle-headers": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/google/angle.git",
+   "branch": "main",
+   "commit": "9d8f8320ed3698e6ecfe5f8ef5d4810548917eb1",
+   "committed": "2026-10-19T23:47:36Z",
+   "updated_at": "2026-10-20T00:09:59Z"
+  },
+  "aom": {
+   "license": "",
+   "source": "list",
+   "git": "https://aomedia.googlesource.com/aom",
+   "branch": "main",
+   "commit": "9440aeedd097343b763dfe1c75af72c99f4a3175",
+   "committed": "2026-10-19T21:41:37Z",
+   "updated_at": "2026-10-20T00:02:00Z"
+  },
+  "avisynth-headers": {
+   "license": "GPL-2.0-or-later (헤더 예외 조항)",
+   "source": "full",
+   "git": "https://github.com/AviSynth/AviSynthPlus.git",
+   "branch": "master",
+   "commit": "affdb40f1b905b0193855d6981f09558230b3ff8",
+   "committed": "2026-10-19T08:05:23Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "brotli": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/google/brotli.git",
+   "branch": "master",
+   "commit": "86ee1f65f62d6272345dee751d49e7d1f01c2b11",
+   "committed": "2026-10-12T17:43:48Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "bzip2": {
+   "license": "",
+   "source": "list",
+   "git": "https://gitlab.com/bzip2/bzip2.git",
+   "branch": "master",
+   "commit": "66c46b8c9436613fd81bc5d03f63a61933a4dcc3",
+   "committed": "2023-05-31T17:09:48.000-07:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "c-ares": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/c-ares/c-ares.git",
+   "branch": "main",
+   "commit": "ef51c2b2af2e33179139eeb1a05ba245a606fc40",
+   "committed": "2026-10-19T16:50:56Z",
+   "updated_at": "2026-10-20T00:02:00Z"
+  },
+  "curl": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/curl/curl.git",
+   "branch": "master",
+   "commit": "eb2b201a2da3bfc6fefd7ff2d8e476e3cb9e5bcb",
+   "committed": "2026-10-19T19:12:22Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "dav1d": {
+   "license": "",
+   "source": "list",
+   "git": "https://code.videolan.org/videolan/dav1d.git",
+   "branch": "master",
+   "commit": "d7a83f6e0f9360188a38ceae0883f3d132d87b47",
+   "committed": "2026-10-17T18:07:40.000+02:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "davs2": {
+   "license": "GPL-2.0-or-later",
+   "source": "full",
+   "git": "https://github.com/saindriches/davs2.git",
+   "branch": "master",
+   "commit": "f50435051b72c168c2b566c544e27fcff71ba61a",
+   "committed": "2023-09-28T04:17:15Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "fast_float": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/fastfloat/fast_float.git",
+   "branch": "main",
+   "commit": "0de7a21da582b6c84b0546772a96549882905d2b",
+   "committed": "2026-10-17T12:55:50Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "ffmpeg": {
+   "license": "GPL-3.0-or-later (--enable-gpl --enable-version3)",
+   "source": "full",
+   "git": "https://github.com/FFmpeg/FFmpeg.git",
+   "branch": "master",
+   "commit": "38ac3a9237d1175e1461e6aee2dee24be1710a55",
+   "committed": "2026-10-19T23:51:00Z",
+   "updated_at": "2026-10-20T00:09:59Z"
+  },
+  "fontconfig": {
+   "license": "",
+   "source": "list",
+   "git": "https://gitlab.freedesktop.org/fontconfig/fontconfig.git",
+   "branch": "main",
+   "commit": "ebec29cb759cca828c3ffc043033f470e0af8367",
+   "committed": "2026-10-16T14:47:16.000+00:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "freetype2": {
+   "license": "FTL 또는 GPL-2.0 (둘 중 하나)",
+   "source": "full",
+   "git": "https://github.com/freetype/freetype.git",
+   "branch": "master",
+   "commit": "0eca44e6e819f9e156eee0de2cbbcffd3a59e47b",
+   "committed": "2026-10-19T04:12:33Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "fribidi": {
+   "license": "LGPL-2.1-or-later",
+   "source": "full",
+   "git": "https://github.com/fribidi/fribidi.git",
+   "branch": "master",
+   "commit": "d2f3e1f4946e7cef9789e1c3ebdb4a60d4314c7f",
+   "committed": "2026-10-15T18:31:49Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "glad": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/Dav1dde/glad.git",
+   "branch": "glad2",
+   "commit": "0a7cf1af9e25e02821587bd4095807fc90b6426a",
+   "committed": "2026-09-28T08:07:03Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "glslang": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/KhronosGroup/glslang.git",
+   "branch": "main",
+   "commit": "73b25650df6dc4545966674531e6b7cc8f5d2407",
+   "committed": "2026-10-19T21:11:00Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "graphengine": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/sekrit-twc/graphengine.git",
+   "branch": "master",
+   "commit": "91c6af4c795c5396d8b974f24b4d2e2ecca04e2d",
+   "committed": "2026-08-01T19:15:23Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "harfbuzz": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/harfbuzz/harfbuzz.git",
+   "branch": "main",
+   "commit": "8c59a6d47a5b7a11cdca174bf9d268c591dec98a",
+   "committed": "2026-10-19T21:53:56Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "highway": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/google/highway.git",
+   "branch": "master",
+   "commit": "c3407ccaaecffa735c911cae3971efa02263211d",
+   "committed": "2026-10-19T18:01:39Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "lame": {
+   "license": "LGPL-2.0-or-later",
+   "source": "full",
+   "git": "https://gitlab.com/shinchiro/lame.git",
+   "branch": "master",
+   "commit": "9a5b35c430a2e6d150d65a96c7d7acdd64962a8f",
+   "committed": "2022-09-28T10:45:07.000+02:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "lcms2": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/mm2/Little-CMS.git",
+   "branch": "master",
+   "commit": "b0f840f0e602549433c45047edaab970edb1d32f",
+   "committed": "2026-10-18T16:48:37Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libarchive": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/libarchive/libarchive.git",
+   "branch": "master",
+   "commit": "03b426003adf12c1eb4c34e72bedb4c2bf1ba8d3",
+   "committed": "2026-10-19T16:39:50Z",
+   "updated_at": "2026-10-20T00:09:59Z"
+  },
+  "libaribcaption": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/xqq/libaribcaption.git",
+   "branch": "master",
+   "commit": "37dde0f32652c32aa98bf92278944d1cfb2e7354",
+   "committed": "2026-10-13T15:27:53Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libass": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/libass/libass.git",
+   "branch": "master",
+   "commit": "f61db567e6593df3470e91594bcd4ad2d0473aff",
+   "committed": "2026-09-17T00:00:00Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libbluray": {
+   "license": "LGPL-2.1-or-later",
+   "source": "full",
+   "git": "https://code.videolan.org/videolan/libbluray.git",
+   "branch": "master",
+   "commit": "448f896091634ab84776a3d062f0e1826e13ac6c",
+   "committed": "2026-10-09T17:34:53.000-04:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libbs2b": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/alexmarsev/libbs2b.git",
+   "branch": "master",
+   "commit": "5ca2d59888df047f1e4b028e3a2fd5be8b5a7277",
+   "committed": "2014-10-17T08:09:04Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libdvdcss": {
+   "license": "GPL-2.0-or-later",
+   "source": "full",
+   "git": "https://code.videolan.org/videolan/libdvdcss.git",
+   "branch": "master",
+   "commit": "811ce97a1d4d1c9d936f4b2707f533a9ef768251",
+   "committed": "2026-07-28T13:46:11.000+02:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libdvdnav": {
+   "license": "GPL-2.0-or-later",
+   "source": "full",
+   "git": "https://code.videolan.org/videolan/libdvdnav.git",
+   "branch": "master",
+   "commit": "8147ccd35e5aae4afdd21171cf7b6b4d8f179d28",
+   "committed": "2026-08-21T19:39:58.000+02:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libdvdread": {
+   "license": "GPL-2.0-or-later",
+   "source": "full",
+   "git": "https://code.videolan.org/videolan/libdvdread.git",
+   "branch": "master",
+   "commit": "0f30df53125b564ef45903714403ce0a1e6c5e9e",
+   "committed": "2026-08-21T21:50:20.000+02:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libiconv": {
+   "license": "LGPL-2.1-or-later",
+   "source": "full",
+   "url": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.18.tar.gz",
+   "hash": "sha256:3b08f5f4f9b4eb82f151a7040bfd6fe6c6fb922efe4b1659c66ea933276965e8"
+  },
+  "libjpeg": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/libjpeg-turbo/libjpeg-turbo.git",
+   "branch": "main",
+   "commit": "2fa570c514a4b0e70342ef8b32ce1cda21b85710",
+   "committed": "2026-10-13T23:28:30Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libjxl": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/libjxl/libjxl.git",
+   "branch": "main",
+   "commit": "ef67fde2ec16d52e644c5a0969230b9a85e3eb31",
+   "committed": "2026-10-06T16:02:32Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libmodplug": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/Konstanty/libmodplug.git",
+   "branch": "master",
+   "commit": "d1b97ed0020bc620a059d3675d1854b40bd2608d",
+   "committed": "2022-01-30T23:36:03Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libmysofa": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/hoene/libmysofa.git",
+   "branch": "main",
+   "commit": "648eed03472e6720a1ea45d1a1f86c4efb569ff9",
+   "committed": "2026-09-08T07:19:38Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libopenmpt": {
+   "license": "",
+   "source": "list",
+   "url": "https://lib.openmpt.org/files/libopenmpt/src/libopenmpt-0.7.12+release.autotools.tar.gz",
+   "hash": "sha256:79ab3ce3672601e525b5cc944f026c80c03032f37d39caa84c8ca3fdd75e0c98"
+  },
+  "libplacebo": {
+   "license": "LGPL-2.1-or-later",
+   "source": "full",
+   "git": "https://github.com/haasn/libplacebo.git",
+   "branch": "master",
+   "commit": "285d1cc8af2ab79b72ac662eb09736de8c12392b",
+   "committed": "2026-10-19T17:24:37Z",
+   "updated_at": "2026-10-20T00:02:00Z"
+  },
+  "libpng": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/glennrp/libpng.git",
+   "branch": "libpng18",
+   "commit": "18ea3e9404a09f42d92f952a4c0d1dd3d688182a",
+   "committed": "2026-10-05T16:35:33Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libpsl": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/rockdaboot/libpsl.git",
+   "branch": "master",
+   "commit": "a629c831d09011f76974d931be7f6167be90673e",
+   "committed": "2026-09-14T11:06:20Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libsamplerate": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/libsndfile/libsamplerate.git",
+   "branch": "master",
+   "commit": "0844c208f683527c08ea8a80acc13b398aa9c8bf",
+   "committed": "2026-08-13T02:47:19Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libsdl2": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/libsdl-org/SDL.git",
+   "branch": "SDL2",
+   "commit": "8acf7cfc0f88717e5c036f60f0314bfcafe39189",
+   "committed": "2026-10-12T20:16:12Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libsixel": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/saitoha/libsixel.git",
+   "branch": "master",
+   "commit": "f0b705a365563c56f977afaca73997ca68669c62",
+   "committed": "2026-10-13T07:15:49Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libsoxr": {
+   "license": "LGPL-2.1-or-later",
+   "source": "full",
+   "git": "https://gitlab.com/shinchiro/soxr.git",
+   "branch": "master",
+   "commit": "945b592b70470e29f917f4de89b4281fbbd540c0",
+   "committed": "2018-02-24T10:53:13.000+00:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libsrt": {
+   "license": "MPL-2.0",
+   "source": "full",
+   "git": "https://github.com/Haivision/srt.git",
+   "branch": "master",
+   "commit": "9f2390232a8256ed4c72a5418c2b2777c49ad737",
+   "committed": "2026-10-15T12:35:38Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libssh": {
+   "license": "LGPL-2.1-or-later",
+   "source": "full",
+   "git": "https://gitlab.com/libssh/libssh-mirror.git",
+   "branch": "master",
+   "commit": "9de02f3d01ba16d06f46c0c4d27aa08d8deeecee",
+   "committed": "2026-10-19T19:33:50.000+02:00",
+   "updated_at": "2026-10-20T00:02:00Z"
+  },
+  "libudfread": {
+   "license": "LGPL-2.1-or-later",
+   "source": "full",
+   "git": "https://code.videolan.org/videolan/libudfread.git",
+   "branch": "master",
+   "commit": "b0bc6957e7e07d5f35391f210596d9eb71cffdd9",
+   "committed": "2026-08-30T18:04:13.000+03:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libunibreak": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/adah1972/libunibreak.git",
+   "branch": "master",
+   "commit": "f8172fe771ef620112247cadfb876aecaa4f769e",
+   "committed": "2026-10-07T03:59:37Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libva": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/intel/libva.git",
+   "branch": "master",
+   "commit": "f3fefceb192ca28abf588aadf2392350aebf46ce",
+   "committed": "2026-09-23T07:59:24Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libvpl": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/intel/libvpl.git",
+   "branch": "main",
+   "commit": "674d015bcb294bc39fa276e99a652ea045423e82",
+   "committed": "2026-07-13T18:45:22Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libvpx": {
+   "license": "",
+   "source": "list",
+   "git": "https://chromium.googlesource.com/webm/libvpx.git",
+   "branch": "main",
+   "commit": "0a6d123f0c8f9945ff464f7eae961931676d3d2c",
+   "committed": "2026-10-19T21:13:05Z",
+   "updated_at": "2026-10-20T00:02:00Z"
+  },
+  "libwebp": {
+   "license": "",
+   "source": "list",
+   "git": "https://chromium.googlesource.com/webm/libwebp.git",
+   "branch": "main",
+   "commit": "1844042d1ca751e62e61df7617dba19c98588339",
+   "committed": "2026-10-19T09:34:01Z",
+   "updated_at": "2026-10-20T00:02:00Z"
+  },
+  "libxml2": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/GNOME/libxml2.git",
+   "branch": "master",
+   "commit": "c79c9612fcc77b06b0d16f35fd363d938bdbbf5e",
+   "committed": "2026-10-17T11:51:17Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libzimg": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/sekrit-twc/zimg.git",
+   "branch": "master",
+   "commit": "67e0603271c080e22c8429856dd4a8a56587e61e",
+   "committed": "2026-09-04T03:27:08Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "libzvbi": {
+   "license": "GPL-2.0-or-later / LGPL-2.0-or-later",
+   "source": "full",
+   "git": "https://github.com/zapping-vbi/zvbi.git",
+   "branch": "main",
+   "commit": "d3a5ee9f2b047bf16cd1ee5ccf6ec05ee75409d0",
+   "committed": "2026-08-12T14:49:11Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "luajit": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/openresty/luajit2.git",
+   "branch": "v2.1-agentzh",
+   "commit": "f6a9b2a6f0386bac736655703e90f1ef534bfbdc",
+   "committed": "2026-10-15T06:58:58Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "lzo": {
+   "license": "GPL-2.0-or-later",
+   "source": "full",
+   "url": "https://www.oberhumer.com/opensource/lzo/download/lzo-2.10.tar.gz",
+   "hash": "sha1:4924676a9bae5db58ef129dc1cebce3baa3c4b5d"
+  },
+  "mpv": {
+   "license": "GPL-2.0-or-later (이 빌드는 GPL 기능 켬)",
+   "source": "full",
+   "git": "https://github.com/mpv-player/mpv.git",
+   "branch": "master",
+   "commit": "6a262d11f63733d37e3ee6d5fafcb1be1ef83952",
+   "committed": "2026-10-18T14:17:02Z",
+   "updated_at": "2026-10-20T00:12:29Z"
+  },
+  "mujs": {
+   "license": "",
+   "source": "list",
+   "git": "https://codeberg.org/ccxvii/mujs.git",
+   "branch": "master",
+   "commit": "aab59f2c8136b55e8eef7a016d5a15fe8cf69f3f",
+   "committed": "2026-10-06T14:45:13+02:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "nghttp2": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/nghttp2/nghttp2.git",
+   "branch": "master",
+   "commit": "7e10fcf3c58e692902939bab8f898bdd9ec9cff7",
+   "committed": "2026-10-13T15:53:27Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "nghttp3": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/ngtcp2/nghttp3.git",
+   "branch": "main",
+   "commit": "d29ceea176cebc1f41c9d818c3b1825143d3f813",
+   "committed": "2026-10-10T09:07:43Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "ngtcp2": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/ngtcp2/ngtcp2.git",
+   "branch": "main",
+   "commit": "48228939787d4b5bea94c7795b8c7fe0781d918e",
+   "committed": "2026-10-11T05:27:11Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "nvcodec-headers": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/FFmpeg/nv-codec-headers.git",
+   "branch": "master",
+   "commit": "71acc268a541f7d7f33cf0387229e3015cfb4977",
+   "committed": "2026-10-17T21:42:20Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "ogg": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/xiph/ogg.git",
+   "branch": "main",
+   "commit": "06a5e0262cdc28aa4ae6797627a783b5010440f0",
+   "committed": "2026-03-02T13:10:35Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "openal-soft": {
+   "license": "LGPL-2.0-or-later",
+   "source": "full",
+   "git": "https://github.com/kcat/openal-soft.git",
+   "branch": "master",
+   "commit": "4a52288b772d1722713675f71bb30f321e78fd80",
+   "committed": "2026-10-19T00:03:18Z",
+   "updated_at": "2026-10-20T00:02:00Z"
+  },
+  "openssl": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/openssl/openssl.git",
+   "branch": "master",
+   "commit": "cc7357b2ad82c157d48525e2813bd600222fe25b",
+   "committed": "2026-10-19T14:12:02Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "opus": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/xiph/opus.git",
+   "branch": "main",
+   "commit": "5f74436ddd50a5e42907b403216284b941fa021e",
+   "committed": "2026-10-17T01:25:43Z",
+   "updated_at": "2026-10-20T00:02:00Z"
+  },
+  "opus-dnn": {
+   "license": "",
+   "source": "list",
+   "url": "https://media.xiph.org/opus/models/opus_data-8a07d57c4fce6fb30f23b3e0d264004e04f1d7b421f5392ef61543d021a439af.tar.gz",
+   "hash": "sha256:8a07d57c4fce6fb30f23b3e0d264004e04f1d7b421f5392ef61543d021a439af"
+  },
+  "rubberband": {
+   "license": "GPL-2.0-or-later",
+   "source": "full",
+   "git": "https://github.com/breakfastquay/rubberband.git",
+   "branch": "default",
+   "commit": "e4296ac80b1170018a110bc326fd0d45a0eb27d6",
+   "committed": "2025-02-27T11:04:40Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "shaderc": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/google/shaderc.git",
+   "branch": "main",
+   "commit": "ba3e587dbc13d423c713e964ac08e094731a034d",
+   "committed": "2026-10-02T03:49:00Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "speex": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/xiph/speex.git",
+   "branch": "master",
+   "commit": "05895229896dc942d453446eba6f9f5ddcf95422",
+   "committed": "2025-06-25T15:14:19Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "spirv-cross": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/KhronosGroup/SPIRV-Cross.git",
+   "branch": "main",
+   "commit": "300681bbcb8365a8d1eacdacdbdd0249bbf1d6b1",
+   "committed": "2026-10-14T11:31:50Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "spirv-headers": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/KhronosGroup/SPIRV-Headers.git",
+   "branch": "main",
+   "commit": "86f980c731e62ae4eaf383d320449d71687936bf",
+   "committed": "2026-10-02T19:57:46Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "spirv-tools": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/KhronosGroup/SPIRV-Tools.git",
+   "branch": "main",
+   "commit": "71f287f18ed78d496e724fbfb1c3feae3a2af75a",
+   "committed": "2026-10-16T17:52:40Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "subrandr": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/afishhh/subrandr.git",
+   "branch": "master",
+   "commit": "8e150b0b49be13e3fd18e1914c2f38efe859455f",
+   "committed": "2026-10-19T14:04:20Z",
+   "updated_at": "2026-10-20T00:09:58Z"
+  },
+  "svtav1": {
+   "license": "",
+   "source": "list",
+   "git": "https://gitlab.com/AOMediaCodec/SVT-AV1.git",
+   "branch": "master",
+   "commit": "2dbd20ca0c6c379c62ba51d687df8a6ed3479fff",
+   "committed": "2026-10-15T09:58:12.000+00:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "uavs3d": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/uavs3/uavs3d.git",
+   "branch": "master",
+   "commit": "0e20d2c291853f196c68922a264bcd8471d75b68",
+   "committed": "2025-12-13T07:23:04Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "uchardet": {
+   "license": "MPL-1.1 / GPL-2.0-or-later / LGPL-2.1-or-later",
+   "source": "full",
+   "git": "https://gitlab.freedesktop.org/uchardet/uchardet.git",
+   "branch": "master",
+   "commit": "06029ec3340cdf6bf9a6a537dafb3f39eda0560e",
+   "committed": "2025-08-08T11:40:10.000+02:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "vapoursynth": {
+   "license": "LGPL-2.1-or-later",
+   "source": "full",
+   "git": "https://github.com/vapoursynth/vapoursynth.git",
+   "branch": "master",
+   "commit": "ba20f3ed42eb1eaf480ddddfb76f9cd07573b2e0",
+   "committed": "2026-10-12T21:02:04Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "vorbis": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/xiph/vorbis.git",
+   "branch": "main",
+   "commit": "1b75110b5a2754ba1931d82dd83cb822b266a21d",
+   "committed": "2026-08-04T01:51:25Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "vulkan": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/KhronosGroup/Vulkan-Loader.git",
+   "branch": "main",
+   "commit": "44b599a5c5fd3c29d86f1d05ffe9e72c65e5b743",
+   "committed": "2026-10-19T20:34:18Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "vulkan-header": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/KhronosGroup/Vulkan-Headers.git",
+   "branch": "main",
+   "commit": "acbb9391c0a597272800cd3f4363661c00a27c77",
+   "committed": "2026-10-16T23:00:04Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "x264": {
+   "license": "GPL-2.0-or-later",
+   "source": "full",
+   "git": "https://code.videolan.org/videolan/x264.git",
+   "branch": "master",
+   "commit": "0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee",
+   "committed": "2025-09-10T09:40:56.000+08:00",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "x265": {
+   "license": "GPL-2.0-or-later",
+   "source": "full",
+   "git": "https://github.com/Multicorewareinc/x265.git",
+   "branch": "master",
+   "commit": "0900b28e7057ec0f4492237963aa92b0f6469a76",
+   "committed": "2026-10-16T08:10:04Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "xxhash": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/Cyan4973/xxHash.git",
+   "branch": "dev",
+   "commit": "680bf463fa1ca0461b9a7c2dab7556e1f54cf4cf",
+   "committed": "2026-09-20T05:53:15Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "xz": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/tukaani-project/xz.git",
+   "branch": "master",
+   "commit": "299eb5c3f597f107fd6019bf156885ac8bfaa5ea",
+   "committed": "2026-10-16T13:21:02Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "zlib": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/zlib-ng/zlib-ng.git",
+   "branch": "develop",
+   "commit": "1727258b764262c73149014cdf6a39bd551b3bd5",
+   "committed": "2026-10-17T22:16:01Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  },
+  "zstd": {
+   "license": "",
+   "source": "list",
+   "git": "https://github.com/facebook/zstd.git",
+   "branch": "dev",
+   "commit": "49cf51799ea051457f57243527aa2058f999f005",
+   "committed": "2026-10-06T01:11:50Z",
+   "updated_at": "2026-10-20T00:01:58Z"
+  }
+ }
+}

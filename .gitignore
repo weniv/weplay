@@ -1,0 +1,6 @@
+weplay.exe
+dist/
+engines/
+test-media/
+*.log
+engines/source-cache/
